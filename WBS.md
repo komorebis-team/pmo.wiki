@@ -1,6 +1,6 @@
 # WBS
 ![WBS](https://github.com/komorebi-connect/pmo/blob/master/KomorebiWBS.png)
-
+[Visualizarlo](https://lucid.app/lucidchart/653135ba-d0c9-4765-92b6-07ae6d7ee692/edit?invitationId=inv_034f4b11-f72c-4c07-8d1f-c7c539f6c90f)
 # Diccionario WBS
 |Nivel WBS	|Código|	Título|	Descripción|	Supuestos y Restricciones|	Riesgos|	Duración (h)|	Equipo asignado|	Presupuesto|
 | -- |--|--|--|--|--|--|--|--|
