@@ -1,5 +1,5 @@
 # WBS
-![WBS](https://github.com/komorebi-connect/pmo/blob/master/000-3.png)
+![WBS](https://github.com/komorebi-connect/pmo/blob/master/KomorebiWBS.png)
 
 # Diccionario WBS
 |Nivel WBS	|Código|	Título|	Descripción|	Supuestos y Restricciones|	Riesgos|	Duración (h)|	Equipo asignado|	Presupuesto|
