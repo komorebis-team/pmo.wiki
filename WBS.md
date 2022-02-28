@@ -1,3 +1,6 @@
+# WBS
+
+# Diccionario WBS
 |Nivel WBS	|Código|	Título|	Descripción|	Supuestos y Restricciones|	Riesgos|	Duración (h)|	Equipo asignado|	Presupuesto|
 | -- |--|--|--|--|--|--|--|--|
 1 | 1 | Amazon Agent RS | Personalización de un sistema de call center basado en Amazon Connect, para mejorar de servicio a cliente | El cliente tiene un sistema existente en el que utiliza Amazon Connect para call center | Todos los mencionados a continuación  |  411,70 | Todo el equipo | 1101 297,50 | |
