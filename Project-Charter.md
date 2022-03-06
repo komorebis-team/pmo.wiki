@@ -74,47 +74,32 @@ Producto mínimo viable (MVP).
 Dos iteraciones de incremento mínimo al negocio (MBI).
 Cinco reportes de estatus.
 Aplicativo final desplegado en AWS.
-Resumen de Calendarización de Hitos 
+## Resumen de Calendarización de Hitos 
 El resumen de la calendarización de hitos se presenta en la tabla a continuación. Conforme el proyecto siga avanzando, el calendario puede ser modificado. Todos los cambios serán comunicados mediante juntas de actualización del estatus del proyecto, organizadas por el project manager. 
 Lista de los hitos del proyecto en relación a la fecha de entrega. 
-Hito del proyecto
-Fecha prevista 
-Formación de equipo
-15 de Febrero, 2022
-Project Charter
-5 de Marzo, 2022
-Plan de trabajo
-21 de Marzo, 2022
-SRS
-21 de Marzo, 2022
-Prueba de arquitectura
-18 de Abril, 2022
-MVP
-2 de Mayo, 2022
-MBI 1.1
-23 de Mayo, 2022
-MBI 1.2
-14 de Junio, 2022
-Producto Final 
-28 de Junio, 2022
+| Hito del proyecto | Fecha prevista |
+| -- | -- |
+|Formación de equipo | 15 de Febrero, 2022 |
+|Project Charter | 5 de Marzo, 2022 |
+| Plan de trabajo | 21 de Marzo, 2022 |
+| SRS | 21 de Marzo, 2022 |
+| Prueba de arquitectura | 18 de Abril, 2022 |
+| MVP | 2 de Mayo, 2022 |
+| MBI 1.1 | 23 de Mayo, 2022 |
+| MBI 1.2 | 14 de Junio, 2022 |
+| Producto Final | 28 de Junio, 2022 |
 
  
 
-
- 
 ## Resumen de Presupuesto 
 A continuación se desglozará el estimado del presupuesto a utilizar en la elaboración del proyecto.
 Resumen de presupuesto – Lista de componentes de los costos de proyecto
-Componente de proyecto
-Costo del componente
-Recursos humanos
-$1,101,297
-Hardware
-$28,850
-Software and licencias
-$8,357
-Total
-$1,138,504
+| Componente de proyecto | Costo del componente |
+| -- | -- |
+| Recursos humanos | $1,101,297 |
+| Hardware | $28,850 |
+| Software and licencias | $8,357 |
+| Total | $1,138,504 |
 
  
 El valor de los recursos humanos se obtuvo por medio del cálculo realizado en el WBS, con la aproximación de las horas que tomará realizar cada actividad. En el hardware se consideró que vamos a utilizar las computadoras que actualmente tenemos, pero se estimó el costo del desgaste de estas durante el proyecto, el cual se calculó conforme el costo actual de la computadora, el tiempo de vida y las 15 semanas de desarrollo donde la estaremos utilizando. Dando como resultado $5,770 por integrante del equipo. Finalmente, el costo del software y licencias se consideró el crédito que el socio formador nos otorgó para poder utilizarlo en su plataforma y la licencia de Visual Paradigm, la cual fue otorgada por la profesora Julieta. 
