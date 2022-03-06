@@ -70,10 +70,10 @@ Se han identificado los siguientes riesgos para el proyecto que realizará la of
 * Los siguientes entregables deberán ser entregados en tiempo y forma para el desarrollo del proyecto Komorebi Connect. Si hay algún cambio de fecha de estos entregables deberán ser aprobados por el grupo de profesores y el patrocinador del proyecto.
 * Documento de especificación de requerimientos del sistema (SRS).
 ## Plan de trabajo
-Producto mínimo viable (MVP).
-Dos iteraciones de incremento mínimo al negocio (MBI).
-Cinco reportes de estatus.
-Aplicativo final desplegado en AWS.
+* Producto mínimo viable (MVP).
+* Dos iteraciones de incremento mínimo al negocio (MBI).
+* Cinco reportes de estatus.
+* Aplicativo final desplegado en AWS.
 ## Resumen de Calendarización de Hitos 
 El resumen de la calendarización de hitos se presenta en la tabla a continuación. Conforme el proyecto siga avanzando, el calendario puede ser modificado. Todos los cambios serán comunicados mediante juntas de actualización del estatus del proyecto, organizadas por el project manager. 
 Lista de los hitos del proyecto en relación a la fecha de entrega. 
