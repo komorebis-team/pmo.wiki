@@ -66,10 +66,10 @@ Se han identificado los siguientes riesgos para el proyecto que realizará la of
 * Efectos originados por nuevos requerimientos, cambios y/o lineamientos solicitados por el cliente.
 * Incidente personal de algún miembro del equipo, no permitiendo seguir con sus labores establecidas en las herramientas de gestión, generando el retraso del equipo.
 * No contar con el crédito suficiente de la plataforma de Amazon Connect para terminar el proyecto.
-* Entregables del Proyecto 
-* Los siguientes entregables deberán ser entregados en tiempo y forma para el desarrollo del proyecto Komorebi Connect. Si hay algún cambio de fecha de estos entregables deberán ser aprobados por el grupo de profesores y el patrocinador del proyecto.
+## Entregables del Proyecto 
+Los siguientes entregables deberán ser entregados en tiempo y forma para el desarrollo del proyecto Komorebi Connect. Si hay algún cambio de fecha de estos entregables deberán ser aprobados por el grupo de profesores y el patrocinador del proyecto.
 * Documento de especificación de requerimientos del sistema (SRS).
-## Plan de trabajo
+* Plan de trabajo
 * Producto mínimo viable (MVP).
 * Dos iteraciones de incremento mínimo al negocio (MBI).
 * Cinco reportes de estatus.
