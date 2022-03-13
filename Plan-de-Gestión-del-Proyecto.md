@@ -14,6 +14,25 @@ Interacción con el cliente|Se comunica con el cliente y mantiene un registro de
 El Pro trabajará con todos los recursos para realizar la planificación del proyecto. Todos los planes de gestión del proyecto y de las subsidiarias serán revisados ​​y aprobados por los diferentes stakeholders involucrados en el proyecto.
 El equipo de trabajo utilizará los recursos que Amazon Connect provee, con limitaciones de uso, por lo qué la precaución y la prudencia al momento de su uso es de suma importancia para la realización del proyecto.
 
+# Alcance del Proyecto
+El alcance del proyecto que realizará la oficina de Komorebi incluye la planeación, el diseño, el desarrollo, las pruebas y despliegue para el sistema especificado. Este proyecto contempla y busca utilizar para su implementación múltiples estándares de software y los diferentes requerimientos establecidos por el cliente y el equipo encargado. Este proyecto también contempla en su alcance tener toda la documentación, los manuales necesarios para que los usuarios finales tengan toda la información necesaria para el uso apropiado del sistema de software. La finalización del proyecto ocurrirá en un transcurso de 11 semanas a partir de la aprobación del Project Sponsor y para fines organizacionales ha sido dividido en diferentes secciones las cuales tienen un orden con propósito.
+El proyecto de Komorebi Connect será realizado por el equipo de ejecución, y todas las porciones de este proyecto serán externalizadas y compartidas a la comunidad. El alcance de este proyecto no incluye ningún cambio futuro a los requerimientos esenciales para el funcionamiento del sistema.
+
+# Listado de Hitos
+La tabla a continuación contiene los principales hitos del proyecto Komorebi Connect. Únicamente se incluyen los hitos más importantes como la finalización de una fase o de una revisión. Existen otros hitos con menor impacto que no se incluyen en la tabla, pero que se pueden revisar en el WBS y la calendarización del proyecto. Si existe cualquier retraso en las actividades que podría impactar un hito o una fecha de entrega, el project manager debe ser notificado de inmediato para mitigar un retraso del proyecto. El project manager comunicará al equipo de desarrollo sobre cualquier cambio que se apruebe en los hitos o la calendarización. 
+|Hito|Descripción|Fecha|
+|--|--|--|
+Project Charter|Documento que establece el propósito y objetivo del proyecto, e identificación de requerimientos a un alto nivel. Además, se establece la base del alcance y las restricciones. |17/Marzo/2021||
+Plan de trabajo|Documento que establece los planes de gestión del proyecto, incluyendo el control de cambios, comunicación, alcance, calendarización, calidad, riesgos, etc.|17/Marzo/2021||
+Documento SRS|Documento que define detalladamente los requerimientos funcionales y no funcionales a considerar para el desarrollo del proyecto de acuerdo al estándar IEEE 830. Además, se incluye la arquitectura y estructura de datos preliminares. |17/Marzo/2021||
+Business Case|Documento orientado a identificar las necesidades del negocio y a definir la manera en que el desarrollo del proyecto ayudará a resolverlo. 
+17/Marzo/2021||
+Prueba de arquitectura|Primera fase de desarrollo en la que se desarrollarán componentes de prueba que simulan la funcionalidad de los reales. El objetivo será comprobar que la arquitectura planeada realmente funciona. |April 18||
+MVP|Primera iteración del producto de software. Cuenta con funcionalidades limitadas, que deberán ser las identificadas en los requerimientos esenciales. |May 2||
+MBI 1.1|Segunda iteración del producto de software. Cuenta con mayor funcionalidad que el MVP, además de incorporar la retroalimentación del equipo de facilitadores del bloque. |May 23||
+MBI 1.2|Tercera iteración del producto de software. Debe tener toda la funcionalidad propuesta inicialmente. Además, incluye la retroalimentación proporcionada por el cliente. |June 14||
+Entrega final|El proyecto concluye al entregarle al cliente el producto de software desarrollado, de acuerdo a las características especificadas y acordadas anteriormente. |June 17||
+
 
 
 
