@@ -4,11 +4,12 @@ A partir del lanzamiento de Amazon Connect, miles de usuarios han cambiado su si
 # Enfoque de Gestión del Proyecto
 El Project Manager, Diego Urgell, tiene la autoridad y responsabilidad general para administrar y ejecutar este proyecto de acuerdo con este Plan de Proyecto y sus Planes de Manejo Secundarios como se especifica en varios documentos oficiales de la oficina. El equipo del proyecto de Komorebi se dividirá en diferentes secciones y roles, como el equipo de ejecución, el facilitador de requerimientos, Identificación y Control de Riesgos, Control de Cambios y Alcance, Recursos Humanos, entre otros. De manera más general, la oficina Komorebi adoptó roles estratégicos para cada miembro del equipo como se muestra a continuación:
 |Rol|Descripción|Responsable|
-Soporte de comunicación|Se asegura de que cada compañero de equipo esté actualizado en el estado del proyecto, así como de asistir a las sesiones del equipo. |Santiago Gabian, Operaciones VP
-Soporte de tecnología |Brinda todo el soporte tecnológico para el proyecto. Esto incluye administrar y guiar al equipo en cuanto al uso de la plataforma AWS. | Agustín Abreu, Soporte de IT
-Líder técnico|Asesora al equipo en decisiones tecnológicas. Ayuda a los programadores cuando existe un problema técnico que está bloqueando el desarrollo. |Yusdivia Molina, Líder técnico
-Gerente del proyecto| Gestiona al  equipo del proyecto. Mantiene un registro de las actividades y fechas de entrega. Asigna actividades a los miembros del equipo, con una fecha de entrega. |Diego Jiménez, Gerente del proyecto
-Interacción con el cliente|Se comunica con el cliente y mantiene un registro de las sesiones. Organiza las preguntas del equipo y las prioriza para que el cliente pueda proporcionar una respuesta.|Diego Isunza, Especialista en atención al cliente.
+| -- | -- | --|
+Soporte de comunicación|Se asegura de que cada compañero de equipo esté actualizado en el estado del proyecto, así como de asistir a las sesiones del equipo. |Santiago Gabian, Operaciones VP||
+Soporte de tecnología |Brinda todo el soporte tecnológico para el proyecto. Esto incluye administrar y guiar al equipo en cuanto al uso de la plataforma AWS. | Agustín Abreu, Soporte de IT ||
+Líder técnico|Asesora al equipo en decisiones tecnológicas. Ayuda a los programadores cuando existe un problema técnico que está bloqueando el desarrollo. |Yusdivia Molina, Líder técnico||
+Gerente del proyecto| Gestiona al  equipo del proyecto. Mantiene un registro de las actividades y fechas de entrega. Asigna actividades a los miembros del equipo, con una fecha de entrega. |Diego Jiménez, Gerente del proyecto||
+Interacción con el cliente|Se comunica con el cliente y mantiene un registro de las sesiones. Organiza las preguntas del equipo y las prioriza para que el cliente pueda proporcionar una respuesta.|Diego Isunza, Especialista en atención al cliente.||
 
 El Pro trabajará con todos los recursos para realizar la planificación del proyecto. Todos los planes de gestión del proyecto y de las subsidiarias serán revisados ​​y aprobados por los diferentes stakeholders involucrados en el proyecto.
 El equipo de trabajo utilizará los recursos que Amazon Connect provee, con limitaciones de uso, por lo qué la precaución y la prudencia al momento de su uso es de suma importancia para la realización del proyecto.
