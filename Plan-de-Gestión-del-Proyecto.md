@@ -25,8 +25,7 @@ La tabla a continuación contiene los principales hitos del proyecto Komorebi Co
 Project Charter|Documento que establece el propósito y objetivo del proyecto, e identificación de requerimientos a un alto nivel. Además, se establece la base del alcance y las restricciones. |17/Marzo/2021||
 Plan de trabajo|Documento que establece los planes de gestión del proyecto, incluyendo el control de cambios, comunicación, alcance, calendarización, calidad, riesgos, etc.|17/Marzo/2021||
 Documento SRS|Documento que define detalladamente los requerimientos funcionales y no funcionales a considerar para el desarrollo del proyecto de acuerdo al estándar IEEE 830. Además, se incluye la arquitectura y estructura de datos preliminares. |17/Marzo/2021||
-Business Case|Documento orientado a identificar las necesidades del negocio y a definir la manera en que el desarrollo del proyecto ayudará a resolverlo. 
-17/Marzo/2021||
+Business Case|Documento orientado a identificar las necesidades del negocio y a definir la manera en que el desarrollo del proyecto ayudará a resolverlo.|17/Marzo/2021||
 Prueba de arquitectura|Primera fase de desarrollo en la que se desarrollarán componentes de prueba que simulan la funcionalidad de los reales. El objetivo será comprobar que la arquitectura planeada realmente funciona. |April 18||
 MVP|Primera iteración del producto de software. Cuenta con funcionalidades limitadas, que deberán ser las identificadas en los requerimientos esenciales. |May 2||
 MBI 1.1|Segunda iteración del producto de software. Cuenta con mayor funcionalidad que el MVP, además de incorporar la retroalimentación del equipo de facilitadores del bloque. |May 23||
