@@ -1,0 +1,17 @@
+# Módulo 5. Calidad del Software
+Como parte de la garantización de la calidad del software en el desarrollo del proyecto Komorebi Connect se harán registros de timelog y defectlog. Con la recolección de estos datos, en el timelog, podremos saber cuánto tiempo se le ha dedicado, los tiempos de interrupciones y el tipo de interrupción. Por el lado del defectlog podremos saber el número de errores, dónde se encuentran estos errores, de qué tipo son y cuánto tiempo aproximadamente se tardó en su resolución. 
+
+## Timelog
+Para el timelog cada integrante del equipo tendrá su propia hoja de cálculo donde reportará el tiempo a lo largo de todo el proyecto. Pero cada semana se harán revisiones y cálculos acerca del avance realizados para poder tener una comparación entre el avance planeado y el actual además del tiempo aproximado  contra el real. 
+La columna de fase se considerarán las siguientes: análisis, diseño, desarrollo, pruebas, implantación y producción. Con estas etiquetas se podría identificar y unir el tiempo total del equipo. Esta acción se realizará al finalizar cada entregable según el sprint, es decir, cada entregable solicitado por el equipo de profesores. Para ello, solo se sumarán los tiempos finales de interrupción y real. 
+Este formato es el correspondiente al C16 del PSP, con un ejemplo de llenado de este modo: 
+
+
+## Defectlog
+Por otro lado, en el defectlog, como su nombre lo indica, se registrarán los errores. El formato utilizado es el script C18 del PSP. En el formato se indica el nombre del proyecto, la fecha, el id, tipo de defecto según la tabla superior con sus códigos correspondientes, la fase donde se inyectó el proyecto  (análisis, diseño, implementación, pruebas, implantación), la fase en que se identificó y eliminó el error, el tiempo utilizado, y una breve descripción. 
+Como el timelog, cada integrante del equipo tendrá su propia hoja de cálculo para el registro de los errores encontrados en sus actividades. El formato a utilizar es el siguiente:
+
+
+
+Una vez se empiece a generar información acerca del desarrollo del proyecto podremos empezar a visualizar patrones de áreas de oportunidad, lo cual nos ayudará a mejorar los procesos del desarrollo. Por ejemplo, si existe la generación de mucho tiempo de interrupción ocasionado por un factor, se podría mitigar esa interrupción. Otro ejemplo, si se repiten muchos errores de sintaxis, el programador deberá de tener más cuidado en esa área y consultar los estándares y el checklist de programación elaborado.  
+
