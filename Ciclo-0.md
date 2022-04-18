@@ -12,7 +12,7 @@ Este formato es el correspondiente al C16 del PSP, con un ejemplo de llenado de 
 Por otro lado, en el defectlog, como su nombre lo indica, se registrarán los errores. El formato utilizado es el script C14 del PSP. En el formato se indica el nombre del proyecto, y demás datos para una fácil identificación de bajo que contexto se hizo el reporte; se tiene los tiempos planeados contra los realmente utilizados, demás de en cada fase un control del número de defectos inyectados y los identificados. Esto nos permitirá ver en que fases de cometen más errores. 
 Como el timelog, cada integrante del equipo tendrá su propia hoja de cálculo para el registro de los errores encontrados en sus actividades. El formato a utilizar es el siguiente:
 
-![c18](https://github.com/komorebis-team/pmo/blob/master/c14.png)
+![c18](https://github.com/komorebis-team/pmo/blob/master/C14.png)
 
 Una vez se empiece a generar información acerca del desarrollo del proyecto podremos empezar a visualizar patrones de áreas de oportunidad, lo cual nos ayudará a mejorar los procesos del desarrollo. Por ejemplo, si existe la generación de mucho tiempo de interrupción ocasionado por un factor, se podría mitigar esa interrupción. Otro ejemplo, si se repiten muchos errores en la compilación, el programador deberá de tener más cuidado en esa área y consultar los estándares y el checklist de programación elaborado.  
 
