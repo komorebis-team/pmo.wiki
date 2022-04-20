@@ -1,4 +1,5 @@
-# Estrategia de aplicación del Timelog y Defectlo
+# Estrategia de aplicación del Timelog y Defectlog
+
 ## Módulo 5. Calidad del Software
 Como parte de la garantización de la calidad del software en el desarrollo del proyecto Komorebi Connect se harán registros de timelog y defectlog. Con la recolección de estos datos, en el timelog, podremos saber cuánto tiempo se le ha dedicado, los tiempos de interrupciones y el tipo de interrupción. Por el lado del defectlog podremos saber el número de errores, dónde se encuentran estos errores, de qué tipo son y cuánto tiempo aproximadamente se tardó en su resolución. 
 
