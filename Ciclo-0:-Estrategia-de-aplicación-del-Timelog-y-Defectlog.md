@@ -1,9 +1,10 @@
 # Estrategia de aplicación del Timelog y Defectlog
 
 ## Módulo 5. Calidad del Software
-![image](https://user-images.githubusercontent.com/48135979/166124267-3b8cc8e9-8c6f-41a5-a529-54b36b56dfed.png)
-![image](https://user-images.githubusercontent.com/48135979/166124275-a82fb4da-87c9-4e4f-9276-311183cb7543.png)
-
+Durante la elaboración de este proyecto utilizaremos las bases del modelo de proceso personal de desarrollo de software (PSP). El cual nos otorga un marco profesional disciplinado para realizar trabajos de software. Para lograr dicho cometido se utilizan métodos, formularios y guiones que nos da una guía de cómo se mide, planifica y amista el trabajo. 
+Por otro lado, el TSP ó proceso de software de equipo toma de base los principios del PSP. Se trata de la conformación de un equipo con integrantes ya experimentados en PSP. Esto apoya a los ingenieros a alcanzar los objetivos establecidos en el proceso de desarrollo de software. 
+Al hacer una recopilación de datos se podrá generar estadística para ver el desempeño actual de los desarrolladores y sus áreas de oportunidad, y poder crecer por medio del auto aprendizaje y auto mejora. 
+De esta manera, al utilizar 2 formatos del PSP (nivel 0) se espera ver una mejora en la calidad de los productos de software, al saber planear y estimar de mejor manera, y con ello gestionar y reducir el número de errores dentro de los entregables. 
 
 Como parte de la garantización de la calidad del software en el desarrollo del proyecto Komorebi Connect se harán registros de timelog y defectlog. Con la recolección de estos datos, en el timelog, podremos saber cuánto tiempo se le ha dedicado, los tiempos de interrupciones y el tipo de interrupción. Por el lado del defectlog podremos saber el número de errores, dónde se encuentran estos errores, de qué tipo son y cuánto tiempo aproximadamente se tardó en su resolución. 
 
