@@ -6,5 +6,5 @@
 [Documento](https://github.com/komorebis-team/pmo/blob/master/DefectLogCiclo2_1Equipo.xlsx)
 
 ##  Checklist del Equipo 1:
-
+[Documento](https://github.com/komorebis-team/pmo/blob/master/checklist.xlsx)
 
