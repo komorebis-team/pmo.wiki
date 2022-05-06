@@ -8,4 +8,5 @@ Ciclo 0:
 Ciclo 1:
 [Ciclo 1](https://github.com/komorebis-team/pmo/wiki/Ciclo-1:-Timelog-y-Defcetlog-fase-de-requerimientos-y-an%C3%A1lisis)
 
-
+Ciclo 2:
+[Ciclo 2](https://github.com/komorebis-team/pmo/wiki/Ciclo-2#ciclo2-timelog-defectlog-y-checklist)
