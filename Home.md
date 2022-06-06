@@ -12,4 +12,4 @@ Ciclo 2:
 [Ciclo 2](https://github.com/komorebis-team/pmo/wiki/Ciclo2:-Timelog,-Defectlog-y-Checklist)
 
 Ciclo 3:
-[Ciclo 3](https://github.com/komorebis-team/pmo/wiki/Ciclo-3:-Incremento-M%C3%ADnimo-de-Negocio-por-iteraci%C3%B3n)
+[Ciclo 3](https://github.com/komorebis-team/pmo/wiki/Ciclo-3:-Timelog-y-Defectlog-del-sistema)
