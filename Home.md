@@ -9,7 +9,7 @@ Ciclo 1:
 [Ciclo 1](https://github.com/komorebis-team/pmo/wiki/Ciclo-1:-Timelog-y-Defcetlog-fase-de-requerimientos-y-an%C3%A1lisis)
 
 Ciclo 2:
-[Ciclo 2](https://github.com/komorebis-team/pmo/wiki/Ciclo2:-Timelog,-Defectlog-y-Checklist)
+[Ciclo 2](https://github.com/komorebis-team/pmo/wiki/Ciclo-2:-Timelog-y-Defectlog-de-la-fase-de-dise%C3%B1o-de-backend)
 
 Ciclo 3:
 [Ciclo 3](https://github.com/komorebis-team/pmo/wiki/Ciclo-3:-Timelog-y-Defectlog-del-sistema)
