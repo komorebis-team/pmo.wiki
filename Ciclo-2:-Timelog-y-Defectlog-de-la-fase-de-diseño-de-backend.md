@@ -1,4 +1,4 @@
-# Timelog, Defectlog y Checklist
+# Timelog y Defectlog de la fase de diseño de backend
 
 ## Timelog del Equipo 1:
 [Documento](https://github.com/komorebis-team/pmo/blob/master/TimelogCiclo2_1Equipo.xlsx)
