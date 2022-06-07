@@ -15,7 +15,11 @@
 
 [Documento](https://github.com/komorebis-team/pmo/blob/master/MedicionesTSP_BackEnd.xlsx)
 # Timelog y Defectlog del sistema
-## Integración de timelog proyecto Komorebi: 
+## Integración de timelog y defectlog del proyecto Komorebi: 
+[Documento](https://github.com/komorebis-team/pmo/blob/master/TimelogFinal%20y%20DefectlogFinal_Komorebi.xlsx)
 
-## Integración de defectlog proyecto Komorebi: 
+# Pruebas
+## Diseño Casos de Prueba
 
+## Técnica Partició de Equivalencia
+[Documento](https://github.com/komorebis-team/pmo/blob/master/Te%CC%81cnicaParticio%CC%81ndeEquivalencia_BackEnd.pdf)
