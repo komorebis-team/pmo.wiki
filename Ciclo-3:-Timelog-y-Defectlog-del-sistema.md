@@ -1,4 +1,4 @@
-# Ciclo 3
+# Timelog y defectlog
 ## Registro individual del Defectlog al Ciclo3: 
 [Documento](https://github.com/komorebis-team/pmo/blob/master/DefectLogCiclo3_1Equipo.xlsx)
 
