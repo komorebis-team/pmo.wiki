@@ -20,6 +20,7 @@
 
 # Pruebas
 ## Diseño Casos de Prueba
+[Documento](https://github.com/komorebis-team/pmo/blob/master/Disen%CC%83oCasosPrueba_Backend.xlsx)
 
 ## Técnica Partició de Equivalencia
 [Documento](https://github.com/komorebis-team/pmo/blob/master/Te%CC%81cnicaParticio%CC%81ndeEquivalencia_BackEnd.pdf)
